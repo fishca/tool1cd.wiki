@@ -1,0 +1,1 @@
+https://github.com/fishca/tool1cd/wiki/_new?wiki%5Bname%5D=_Footer#
